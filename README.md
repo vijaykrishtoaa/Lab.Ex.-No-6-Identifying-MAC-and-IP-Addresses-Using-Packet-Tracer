@@ -49,8 +49,12 @@ Switch1	000C:85CC:1DA7	00D0:D311:C788	N/A	N/A<br>
 ________________________________________
 # Output (Screenshots)
 •	PDU details for local communication<br>
-•	PDU details for remote communication<br>
-•	Tables showing MAC/IP changes through each device<br>
+<img width="1916" height="1075" alt="Screenshot 2026-12-22 195655" src="https://github.com/user-attachments/assets/087cb6fa-b1f8-4d67-8809-f7fce964b719" />
+
+•	PDU details for remote communication
+<img width="1917" height="1078" alt="Screenshot 2026-12-22 195724" src="https://github.com/user-attachments/assets/324524a2-7a42-4ec1-849b-04875438157c" />
+
+
 ________________________________________
 # Result
 Successfully captured and analyzed MAC and IP addresses for both local and remote communications. Verified that MAC addresses change at each hop while IP addresses remain constant from source to destination.
